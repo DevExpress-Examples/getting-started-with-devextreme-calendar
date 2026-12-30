@@ -6,6 +6,6 @@ import CalendarContent from '../CalendarContent.vue';
 describe('CalendarContent', () => {
   it('renders properly', () => {
     const wrapper = mount(CalendarContent);
-    expect(wrapper.find('#container').exists()).toBe(true);
+    expect(wrapper.find('.dx-widget').exists()).toBe(true);
   });
 });

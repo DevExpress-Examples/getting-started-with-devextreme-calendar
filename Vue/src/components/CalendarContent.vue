@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import DxCalendar, { type DxCalendarTypes } from 'devextreme-vue/calendar';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 
 function changeYear(date: Date): Date {
   const thisDate = new Date();
