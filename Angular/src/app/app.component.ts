@@ -1,14 +1,13 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import { NgClass } from '@angular/common';
-import { DxCalendarTypes } from 'devextreme-angular/ui/calendar';
+import { DxCalendarModule } from 'devextreme-angular';
+import type { DxCalendarTypes } from 'devextreme-angular/ui/calendar';
 
-import { DxCalendarModule } from 'devextreme-angular/ui/calendar';
 
 @Component({
     selector: 'app-root',
     imports: [DxCalendarModule, NgClass],
     templateUrl: './app.component.html',
-    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./app.component.scss'],
 })
 export class AppComponent {
