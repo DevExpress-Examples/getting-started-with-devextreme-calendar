@@ -1,5 +1,5 @@
 import { useCallback } from 'react';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import './App.css';
 import Calendar, { type CalendarTypes } from 'devextreme-react/calendar';
 import CustomCell from './CustomCell';
